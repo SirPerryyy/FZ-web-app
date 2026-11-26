@@ -1,5 +1,205 @@
 [
   {
+    "RaceTitle": "RACE 8: Barcelona",
+    "FlagURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF85DoDq29cXkQHATdZ7CCleps4UhdHofDsxhqM1W1vw&s=10",
+    "Img1Path": "Assets\\RaceImages\\Season4\\bar1.jpg",
+    "Img2Path": "Assets\\RaceImages\\Season4\\bar3.jpg",
+    "Img3Path": "Assets\\RaceImages\\Season4\\bar2.jpg",
+    "Drivers": [
+      {
+        "DriverName": "Bobbi",
+        "DriverTeamFlexBox": "flexboxRedbull",
+        "DriverTime": "1:12:948",
+        "DriverPoints": "+26",
+        "HasFL": true
+      },
+      {
+        "DriverName": "Lux",
+        "DriverTeamFlexBox": "flexboxRedbull",
+        "DriverTime": "1:13:723",
+        "DriverPoints": "+21",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Kimi Fernandes",
+        "DriverTeamFlexBox": "flexboxLotus",
+        "DriverTime": "1:13:349",
+        "DriverPoints": "+18",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Sir Perry",
+        "DriverTeamFlexBox": "flexboxLotus",
+        "DriverTime": "1:13:278",
+        "DriverPoints": "+15",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Pablo Carpincho",
+        "DriverTeamFlexBox": "flexboxWilliams",
+        "DriverTime": "1:14:804",
+        "DriverPoints": "+10",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Twenty Miles",
+        "DriverTeamFlexBox": "flexboxWilliams",
+        "DriverTime": "1:15:053",
+        "DriverPoints": "+8",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Smooth Operator",
+        "DriverTeamFlexBox": "flexboxMclaren",
+        "DriverTime": "1:20:411",
+        "DriverPoints": "DNF",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Andrea Valli",
+        "DriverTeamFlexBox": "flexboxFerrari",
+        "DriverTime": "N/A",
+        "DriverPoints": "DNS",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Nicolae Fenicusescu",
+        "DriverTeamFlexBox": "flexboxMercedes",
+        "DriverTime": "N/A",
+        "DriverPoints": "DNS",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Doggy",
+        "DriverTeamFlexBox": "flexboxMercedes",
+        "DriverTime": "N/A",
+        "DriverPoints": "DNS",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Alvaro Preguica",
+        "DriverTeamFlexBox": "flexboxAudi",
+        "DriverTime": "N/A",
+        "DriverPoints": "DNS",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Flashark",
+        "DriverTeamFlexBox": "flexboxMclaren",
+        "DriverTime": "N/A",
+        "DriverPoints": "DNS",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Robert Visoiu",
+        "DriverTeamFlexBox": "flexboxAudi",
+        "DriverTime": "N/A",
+        "DriverPoints": "DNS",
+        "HasFL": false
+      }
+    ]
+  },
+  {
+    "RaceTitle": "RACE 8: Barcelona [SPRINT RACE]",
+    "FlagURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF85DoDq29cXkQHATdZ7CCleps4UhdHofDsxhqM1W1vw&s=10",
+    "Img1Path": "Assets\\RaceImages\\Season4\\barsp1.jpg",
+    "Img2Path": "Assets\\RaceImages\\Season4\\barsp3.jpg",
+    "Img3Path": "Assets\\RaceImages\\Season4\\barsp2.jpg",
+    "Drivers": [
+      {
+        "DriverName": "Bobbi",
+        "DriverTeamFlexBox": "flexboxRedbull",
+        "DriverTime": "1:14:354",
+        "DriverPoints": "+8",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Kimi Fernandes",
+        "DriverTeamFlexBox": "flexboxLotus",
+        "DriverTime": "1:14:309",
+        "DriverPoints": "+6",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Pablo Carpincho",
+        "DriverTeamFlexBox": "flexboxWilliams",
+        "DriverTime": "1:15:122",
+        "DriverPoints": "+5",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Lux",
+        "DriverTeamFlexBox": "flexboxRedbull",
+        "DriverTime": "1:13:900",
+        "DriverPoints": "+4",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Sir Perry",
+        "DriverTeamFlexBox": "flexboxLotus",
+        "DriverTime": "1:15:524",
+        "DriverPoints": "+3",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Twenty Miles",
+        "DriverTeamFlexBox": "flexboxWilliams",
+        "DriverTime": "1:17:208",
+        "DriverPoints": "+2",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Alvaro Preguica",
+        "DriverTeamFlexBox": "flexboxAudi",
+        "DriverTime": "N/A",
+        "DriverPoints": "DNS",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Andrea Valli",
+        "DriverTeamFlexBox": "flexboxFerrari",
+        "DriverTime": "N/A",
+        "DriverPoints": "DNS",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Nicolae Fenicusescu",
+        "DriverTeamFlexBox": "flexboxMercedes",
+        "DriverTime": "N/A",
+        "DriverPoints": "DNS",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Doggy",
+        "DriverTeamFlexBox": "flexboxMercedes",
+        "DriverTime": "N/A",
+        "DriverPoints": "DNS",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Smooth Operator",
+        "DriverTeamFlexBox": "flexboxMclaren",
+        "DriverTime": "N/A",
+        "DriverPoints": "DNS",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Flashark",
+        "DriverTeamFlexBox": "flexboxMclaren",
+        "DriverTime": "N/A",
+        "DriverPoints": "DNS",
+        "HasFL": false
+      },
+      {
+        "DriverName": "Robert Visoiu",
+        "DriverTeamFlexBox": "flexboxAudi",
+        "DriverTime": "N/A",
+        "DriverPoints": "DNS",
+        "HasFL": false
+      }
+    ]
+  },
+  {
     "RaceTitle": "RACE 7: Austria",
     "FlagURL": "https://upload.wikimedia.org/wikipedia/commons/4/41/Flag_of_Austria.svg",
     "Img1Path": "Assets\\RaceImages\\Season4\\au1.jpg",
@@ -98,7 +298,7 @@
         "HasFL": false
       }
     ]
-  },  
+  },
   {
     "RaceTitle": "RACE 7: Austria [SPRINT RACE]",
     "FlagURL": "https://upload.wikimedia.org/wikipedia/commons/4/41/Flag_of_Austria.svg",
